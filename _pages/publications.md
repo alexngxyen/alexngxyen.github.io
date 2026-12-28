@@ -24,7 +24,7 @@ Navigation in GNSS-Denied Environments," in <i>IEEE Aerospace and Electronic Sys
 
 Conference Publications
 ------
-* <b>A. A. Nguyen </b>, F. Jabbari, and M. Egerstedt. "Energy-Based Scheduling for Collaborative Robot Mobility," in <i>American Control Conference</i>, 2026, pp. 3457-3462. [[PDF]](https://alexngxyen.github.io/files/Energy_Based_Scheduling_for_Collaborative_Robot_Mobility)
+* <b>A. A. Nguyen </b>, F. Jabbari, and M. Egerstedt. "Energy-Based Scheduling for Collaborative Robot Mobility," in <i>American Control Conference</i>, 2026, pp. 3457-3462. [[PDF]](https://alexngxyen.github.io/files/Energy_Based_Scheduling_for_Collaborative_Robot_Mobility.pdf)
 
 * <b>A. A. Nguyen </b>, F. Jabbari, and M. Egerstedt. "Mutualistic Interactions in Heterogeneous Multi-Agent Systems," in <i>IEEE Conference on Decision and Control </i>, 2023, pp. 411-418. [[PDF]](https://alexngxyen.github.io/files/Mutualistic_Interactions_in_Heterogeneous_Multi-Agent_Systems.pdf)
 
